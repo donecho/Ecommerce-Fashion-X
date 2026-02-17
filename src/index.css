@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* enable dark mode */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* GLOBAL COLORS */
+body {
+  @apply bg-white text-gray-900;
+}
+
+.dark body {
+  @apply bg-gray-900 text-gray-100;
+}
