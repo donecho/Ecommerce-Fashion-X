@@ -11,6 +11,7 @@ import Login from "../pages/Login";
 import Profile from "../pages/Profile";
 import ProtectedRoute from "../components/product/ProtectRoute";
 import PaymentSuccess from "../pages/PaymentSuccess";
+import Register from "../pages/Register";
 
 
 export default function AppRoutes() {
@@ -26,6 +27,7 @@ export default function AppRoutes() {
       <Route path="/wishlist" element={<Wishlist />} />
       <Route path="/login" element={<Login />} />
       <Route path="/success" element={<PaymentSuccess />} />
+      <Route path="/register" element={<Register />} />
 
 
       <Route

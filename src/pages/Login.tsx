@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 
 export default function Login() {
@@ -48,6 +48,17 @@ export default function Login() {
           Login
         </button>
       </form>
+
+      {/* Register redirect */}
+      <p className="text-center text-sm mt-6 text-gray-600 dark:text-gray-400">
+        Don't have an account?{" "}
+        <Link
+          to="/register"
+          className="text-indigo-600 hover:underline font-medium"
+        >
+          Register
+        </Link>
+      </p>
     </div>
   );
 }
